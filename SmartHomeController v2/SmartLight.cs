@@ -12,7 +12,7 @@ namespace SmartHomeController
         private double brightness;
         private string colour;
 
-        // Public properties
+        // Public propertie
         public double Brightness
         {
             get { return brightness; }
